@@ -1,10 +1,6 @@
 <div align="center">
 
-<h1>KATARION</h1>
-
-<strong>Software Engineering &amp; Artificial Intelligence</strong>
-
-We design, build and operate scalable digital products for businesses.
+<a href="https://katarion.io"><img src="brand/katarion-banner.svg" alt="Katarion — Software engineering and AI" width="100%"></a>
 
 [Website](https://katarion.io) · [Contact](mailto:company@katarion.io)
 
