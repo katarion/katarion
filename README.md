@@ -22,13 +22,13 @@ Katarion is a founder-led engineering and AI company. The people you talk to are
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/utensils-crossed.svg?color=%23e5262e" width="20" height="20" align="center" alt=""> [Ninaku](https://ninaku.io)
+### <img src="https://api.iconify.design/lucide/utensils-crossed.svg?color=%23e5262e" width="20" height="20" align="absmiddle" alt=""> [Ninaku](https://ninaku.io)
 The point of sale for restaurants, bars and cafés, run from the phones your team already has.
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/receipt-text.svg?color=%23e5262e" width="20" height="20" align="center" alt=""> Valtixor
+### <img src="https://api.iconify.design/lucide/receipt-text.svg?color=%23e5262e" width="20" height="20" align="absmiddle" alt=""> Valtixor
 Our electronic invoicing engine: the hard fiscal plumbing, ready to plug into your product.
 
 </td>
@@ -39,10 +39,10 @@ Our electronic invoicing engine: the hard fiscal plumbing, ready to plug into yo
 
 | Area | What you get |
 | :-- | :-- |
-| <img src="https://api.iconify.design/lucide/blocks.svg?color=%23e5262e" width="20" height="20" align="center" alt=""> **Custom software** | Multi-tenant platforms, APIs, web and mobile apps |
-| <img src="https://api.iconify.design/lucide/landmark.svg?color=%23e5262e" width="20" height="20" align="center" alt=""> **Banking & fintech** | Digital channels, from microfrontends to mobile banking |
-| <img src="https://api.iconify.design/lucide/bot.svg?color=%23e5262e" width="20" height="20" align="center" alt=""> **Applied AI** | Assistants and automations built with Claude |
-| <img src="https://api.iconify.design/lucide/cloud.svg?color=%23e5262e" width="20" height="20" align="center" alt=""> **Cloud & DevOps** | AWS infrastructure, CI/CD and monitoring |
+| <img src="https://api.iconify.design/lucide/blocks.svg?color=%23e5262e" width="20" height="20" align="absmiddle" alt=""> **Custom software** | Multi-tenant platforms, APIs, web and mobile apps |
+| <img src="https://api.iconify.design/lucide/landmark.svg?color=%23e5262e" width="20" height="20" align="absmiddle" alt=""> **Banking & fintech** | Digital channels, from microfrontends to mobile banking |
+| <img src="https://api.iconify.design/lucide/bot.svg?color=%23e5262e" width="20" height="20" align="absmiddle" alt=""> **Applied AI** | Assistants and automations built with Claude |
+| <img src="https://api.iconify.design/lucide/cloud.svg?color=%23e5262e" width="20" height="20" align="absmiddle" alt=""> **Cloud & DevOps** | AWS infrastructure, CI/CD and monitoring |
 
 ## How we work
 
