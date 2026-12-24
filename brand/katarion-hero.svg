@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Katarion. Software that ships. AI that works.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#151b33"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#e5262e" stop-opacity=".35"/><stop offset="1" stop-color="#e5262e" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+  </defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    .ring{fill:none;stroke:#e5262e;stroke-width:2;transform-origin:1010px 210px;animation:pulse 4s ease-out infinite;opacity:0}
+    .r2{animation-delay:1.33s}.r3{animation-delay:2.66s}
+    @keyframes pulse{0%{transform:scale(.55);opacity:.8}100%{transform:scale(1.7);opacity:0}}
+    @media (prefers-reduced-motion:reduce){.ring{animation:none;opacity:.2}}
+  </style>
+  <rect width="1280" height="420" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="18" fill="url(#grid)"/>
+  <circle cx="1010" cy="210" r="230" fill="url(#glow)"/>
+  <circle class="ring" cx="1010" cy="210" r="120"/><circle class="ring r2" cx="1010" cy="210" r="120"/><circle class="ring r3" cx="1010" cy="210" r="120"/>
+  <circle cx="1010" cy="210" r="104" fill="#0b1020" stroke="#f5f6fa" stroke-width="20"/>
+  <circle cx="1010" cy="210" r="56" fill="#e5262e"/>
+  <text x="80" y="108" fill="#e5262e" font-size="24" font-weight="700" letter-spacing="8">KATARION</text>
+  <text x="76" y="200" fill="#ffffff" font-size="70" font-weight="800">Software that ships.</text>
+  <text x="76" y="282" fill="#ffffff" font-size="70" font-weight="800">AI that works<tspan fill="#e5262e">.</tspan></text>
+  <text x="80" y="348" fill="#aab3cc" font-size="25">Products and engineering for Latin America and Europe</text>
+</svg>
