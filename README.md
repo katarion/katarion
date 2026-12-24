@@ -37,7 +37,7 @@ Our electronic invoicing engine: the hard fiscal plumbing, ready to plug into yo
 
 ## What we build for you
 
-| | |
+| Area | What you get |
 | :-- | :-- |
 | 🧩 **Custom software** | Multi-tenant platforms, APIs, web and mobile apps |
 | 🏦 **Banking & fintech** | Digital channels, from microfrontends to mobile banking |
