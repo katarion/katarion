@@ -72,6 +72,6 @@ We start with your problem, not with a framework. And we stay after launch.
 ### Got something worth building?
 **[Tell us about it →](https://wa.me/593992703390)** · [katarion.io](https://katarion.io) (ES / EN)
 
-<sub>© Katarion SAS</sub>
+<sub>© Katarion</sub>
 
 </div>
