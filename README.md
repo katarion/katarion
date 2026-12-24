@@ -1,32 +1,77 @@
 <div align="center">
 
-<a href="https://katarion.io"><img src="brand/katarion-banner.svg" alt="Katarion — Software engineering and AI" width="100%"></a>
+<a href="https://katarion.io"><img src="brand/katarion-hero.svg" alt="Katarion. Software that ships. AI that works." width="100%"></a>
 
-[Website](https://katarion.io) · [Contact](mailto:company@katarion.io)
+<br>
 
-Ecuador · Colombia · Spain
+[![Website](https://img.shields.io/badge/katarion.io-e5262e?style=for-the-badge&logoColor=white)](https://katarion.io)
+[![WhatsApp](https://img.shields.io/badge/Talk_to_us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/593992703390)
+[![Email](https://img.shields.io/badge/company@katarion.io-0b1020?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:company@katarion.io)
+
+**Claude Partner Network member** · Ecuador · Colombia · Spain
 
 </div>
 
----
+<br>
 
-## What we do
+## We don't just advise. We build, ship and run our own products.
 
-| Practice | Focus |
-| :--- | :--- |
-| **Software engineering** | Robust, maintainable business applications and digital platforms. |
-| **Artificial intelligence** | Intelligent automation and practical AI integrations. |
-| **Cloud & DevOps** | Infrastructure, delivery pipelines and scalable operations. |
-| **Product engineering** | From discovery and architecture to delivery and continuous improvement. |
+Katarion is a founder-led engineering and AI company. The people you talk to are the people who design your architecture and write your code.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🍽️ [Ninaku](https://ninaku.io)
+The point of sale for restaurants, bars and cafés, run from the phones your team already has.
+
+</td>
+<td width="50%" valign="top">
+
+### 🧾 Valtixor
+Our electronic invoicing engine: the hard fiscal plumbing, ready to plug into your product.
+
+</td>
+</tr>
+</table>
+
+## What we build for you
+
+| | |
+| :-- | :-- |
+| 🧩 **Custom software** | Multi-tenant platforms, APIs, web and mobile apps |
+| 🏦 **Banking & fintech** | Digital channels, from microfrontends to mobile banking |
+| 🤖 **Applied AI** | Assistants and automations built with Claude |
+| ☁️ **Cloud & DevOps** | AWS infrastructure, CI/CD and monitoring |
 
 ## How we work
 
-We bring engineering, design and technology together to solve real business problems, with a focus on quality, scalability and long-term value.
+**Diagnose** → **Design** → **Build** → **Operate**
 
-## Let’s build together
+We start with your problem, not with a framework. And we stay after launch.
 
-For projects, partnerships or general inquiries, visit [katarion.io](https://katarion.io) or email [company@katarion.io](mailto:company@katarion.io).
+## Our toolbox
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,angular,vue,nuxtjs,dotnet&theme=dark" alt="TypeScript, Node.js, NestJS, React, Next.js, Angular, Vue, Nuxt, .NET">
+<br>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,kubernetes,aws,gcp,azure,cloudflare,git&theme=dark" alt="PostgreSQL, MongoDB, Docker, Kubernetes, AWS, Google Cloud, Azure, Cloudflare, Git">
+
+</div>
+
+## Founders
+
+**[Francisco Marín](https://www.linkedin.com/in/francisco-marin-89a3a3152/)** · Frontend, design systems, microfrontends and APIs<br>
+**[Jipson Saad](https://www.linkedin.com/in/jipson-saad/)** · Architecture, microservices and event-driven systems
 
 ---
 
-<sub>© Katarion SAS · Latin America &amp; Europe</sub>
+<div align="center">
+
+### Got something worth building?
+**[Tell us about it →](https://wa.me/593992703390)** · [katarion.io](https://katarion.io) (ES / EN)
+
+<sub>© Katarion SAS</sub>
+
+</div>
