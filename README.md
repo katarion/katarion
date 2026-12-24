@@ -28,7 +28,7 @@ The point of sale for restaurants, bars and cafés, run from the phones your tea
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/receipt-text.svg?color=%23e5262e" width="20" height="20" align="absmiddle" alt=""> Valtixor
+### <img src="https://api.iconify.design/lucide/receipt-text.svg?color=%23e5262e" width="20" height="20" align="absmiddle" alt=""> [Valtixor](https://valtixor.katarion.io)
 Our electronic invoicing engine: the hard fiscal plumbing, ready to plug into your product.
 
 </td>
