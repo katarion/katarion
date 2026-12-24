@@ -62,8 +62,8 @@ We start with your problem, not with a framework. And we stay after launch.
 
 ## Founders
 
-**[Francisco Marín](https://www.linkedin.com/in/francisco-marin-89a3a3152/)** · Frontend, design systems, microfrontends and APIs<br>
-**[Jipson Saad](https://www.linkedin.com/in/jipson-saad/)** · Architecture, microservices and event-driven systems
+**[Francisco Marín](https://www.linkedin.com/in/francisco-marin-89a3a3152/)** · Software architect and tech lead. Frontend specialist, hands-on across backend and cloud<br>
+**[Jipson Saad](https://www.linkedin.com/in/jipson-saad/)** · Software architect and tech lead. Backend specialist, hands-on across frontend and cloud
 
 ---
 
